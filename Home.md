@@ -2,8 +2,8 @@ Welcome to the Agendamento wiki!
 
 ##Etapas Projeto 
 * Criar Página HTML ok 
-* Horário Início /Termino/ Intervalo de horário
+* Horário Início /Termino/ Intervalo de horário ok 
 * Salvar Horário  / Criar Banco de dados
 * Ler Horários marcados 
-* Alterar Horários
-* Travar 1 Horário por pessoa 
+* Alterar Horários ok
+* Permissão da pessoa alterar apenas os próprios agendamentos ok  
